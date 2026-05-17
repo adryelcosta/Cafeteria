@@ -1,0 +1,66 @@
+/* Estilo específico para a página de cardápio */
+.container-cardapio {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.tabela-cardapio {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabela-cardapio th, .tabela-cardapio td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.tabela-cardapio th {
+    background-color: #4b2c20;
+    color: white;
+    border-radius: 5px 5px 0 0;
+}
+
+.lista-comidas {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-comidas li {
+    padding: 10px 0;
+    border-bottom: 1px dashed #ccc;
+}
+
+/* Efeito Hover nos botões (Desafio Extra do Professor) */
+.botao:hover {
+    background-color: #5d4037;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+/* Botão "Voltar para Home" Personalizado */
+.botao-retornar {
+    display: inline-block;
+    background-color: #4b2c20; /* Marrom escuro idêntico ao seu header */
+    color: #ffffff !important; /* Força o texto a ficar branco, ignorando o padrão de links */
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px; /* Bordas arredondadas estilo pílula, bem moderno */
+    box-shadow: 0 4px 10px rgba(75, 44, 32, 0.2); /* Sombra sutil na cor do café */
+    transition: all 0.3s ease; /* Faz a mágica da animação suave acontecer */
+    cursor: pointer;
+}
+
+/* Efeito ao passar o mouse por cima (Hover) - Requisito Extra! */
+.botao-retornar:hover {
+    background-color: #d7ccc8; /* Inverte para o bege dourado do seu banner */
+    color: #4b2c20 !important; /* O texto muda para marrom escuro para dar contraste */
+    transform: translateY(-3px); /* O botão sobe levemente, dando efeito de flutuação */
+    box-shadow: 0 6px 15px rgba(75, 44, 32, 0.35); /* A sombra aumenta ao subir */
+}

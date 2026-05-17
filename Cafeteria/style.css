@@ -1,0 +1,91 @@
+/* Configurações Gerais */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdfaf6;
+    color: #4b2c20;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #3e2723;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 5px solid #d4a373;
+}
+
+nav { background-color: #5d4037; padding: 10px; }
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+}
+
+nav a {
+    color: #d7ccc8;
+    text-decoration: none;
+    padding: 10px;
+    font-weight: bold;
+}
+
+nav a:hover { color: white; text-decoration: underline; }
+
+.banner {
+    background: #d4a373;
+    padding: 60px;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    max-width: 1100px;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+main { flex: 3; }
+
+aside {
+    flex: 1;
+    background: #efebe9;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #d7ccc8;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.cards-area { display: flex; gap: 10px; }
+
+.card {
+    flex: 1;
+    border: 1px solid #d7ccc8;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+img {
+    max-width: 100%; /* Isso faz a imagem caber na tela */
+    height: auto;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+footer {
+    background: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
